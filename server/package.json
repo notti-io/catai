@@ -89,7 +89,7 @@
     "typedoc": "^0.25.13",
     "typedoc-plugin-missing-exports": "^2.0.1",
     "typescript": "^5.4.5",
-    "zx": "^7.2.3"
+    "zx": "^8.8.5"
   },
   "dependencies": {
     "@tinyhttp/app": "^2.1.4",
